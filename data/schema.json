@@ -1,0 +1,290 @@
+{
+  "repo": "austin-animal-shelter-outcomes-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "aac_intakes_outcomes.parquet",
+      "rows": 79672,
+      "bytes": 3238295,
+      "columns": [
+        {
+          "column": "age_upon_outcome",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_id_outcome",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "date_of_birth",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_subtype",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sex_upon_outcome",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_outcome_(days)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_outcome_(years)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_outcome_age_group",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_datetime",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_month",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_monthyear",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_weekday",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_hour",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "dob_year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "dob_month",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "dob_monthyear",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_intake",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_id_intake",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "breed",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "found_location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_condition",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sex_upon_intake",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_intake_(days)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_intake_(years)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_upon_intake_age_group",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_datetime",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_month",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_monthyear",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_weekday",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_hour",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "time_in_shelter",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "time_in_shelter_days",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "aac_intakes.parquet",
+      "rows": 80187,
+      "bytes": 2158458,
+      "columns": [
+        {
+          "column": "age_upon_intake",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "breed",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "datetime",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "datetime2",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "found_location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_condition",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "intake_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sex_upon_intake",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "aac_outcomes.parquet",
+      "rows": 80681,
+      "bytes": 1729304,
+      "columns": [
+        {
+          "column": "age_upon_outcome",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "animal_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "breed",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "color",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "date_of_birth",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "datetime",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "monthyear",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_subtype",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "outcome_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sex_upon_outcome",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
